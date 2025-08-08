@@ -1,0 +1,2 @@
+This project is used to analyzing the dataset of “Car_data.csv” to draw meaningful insights from it. This analysis helps the client to get how can a car manufacturer optimize pricing and product development decisions to maximize profitability while meeting consumer demand. By doing analysis of cars data the relationship between a car's features, market category, and pricing, and identifying which features and categories are most popular among consumers and most profitable for the manufacturer.
+
